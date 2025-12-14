@@ -29,11 +29,18 @@ Our app uses the following third-party services:
 
 ### Google AdMob
 Used for displaying advertisements. AdMob may collect:
+- **Advertising ID**: Your device's unique advertising identifier (Android Advertising ID or IDFA) used for ad personalization, measurement, and frequency capping
 - Device identifiers
 - IP address
 - Usage data
+- Ad interaction data (impressions, clicks)
 
-For more information, see [Google's Privacy Policy](https://policies.google.com/privacy)
+The Advertising ID is used for:
+- Showing personalized advertisements based on your interests
+- Measuring ad performance and analytics
+- Limiting how often you see the same advertisement
+
+For more information, see [Google's Privacy Policy](https://policies.google.com/privacy) and [How Google Uses Information](https://policies.google.com/technologies/partner-sites)
 
 ### Google Play Billing
 Used for processing in-app purchases. Subject to [Google Play's Terms of Service](https://play.google.com/about/play-terms/)
